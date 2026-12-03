@@ -1,0 +1,13 @@
+Q3 – PHP Project Quote Walkthrough
+
+In this question, I created a PHP page named quote.php for the UCP Events project. The page displays a project quotation containing three sample services: Website Development, Event Management System and Mobile Application.
+
+PHP variables are used to store the names and prices of these services. The total price is calculated by adding all three prices. A booking charge is also calculated using the last two digits of my roll number multiplied by Rs. 25. My roll number ends in 83, so the booking charge is Rs. 2,075.
+
+The total service price is Rs. 23,000. After adding the booking charge, the grand total becomes Rs. 25,075. PHP's date() function is used to display the current date automatically.
+
+The PHP code runs on the server. The browser sends a request to the server, PHP processes the code, and the server returns the generated HTML page to the browser.
+
+Reference: John Dean, Web Programming with HTML5, CSS, and JavaScript, Jones & Bartlett Learning, 2018.
+
+Relevant Chapter: PHP and Server-Side Web Programming.
