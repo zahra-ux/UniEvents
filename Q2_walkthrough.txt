@@ -1,0 +1,11 @@
+Q2 – Form and GET/POST Walkthrough
+
+The project registration form is created using HTML. It contains different input controls, including text fields, an email field, a date picker, a dropdown menu, radio buttons, checkboxes and a message area. These controls allow students to enter their registration information and select their preferred event.
+
+A hidden field is also included to store the student's roll number automatically. The user does not need to enter it manually. The form provides Submit and Reset buttons.
+
+The form is connected to a PHP file named process.php, which receives and displays the submitted information. I tested the form using both GET and POST methods. In the GET method, submitted information appears in the URL. In the POST method, the information is sent in the request body and does not appear in the URL.
+
+GET is not suitable for sensitive information such as passwords or payment details because its data can be visible in the URL.
+
+Reference: John Dean, Web Programming with HTML5, CSS, and JavaScript, Jones & Bartlett Learning, 2018.

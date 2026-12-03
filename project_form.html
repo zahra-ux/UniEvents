@@ -1,0 +1,227 @@
+<!-- Roll Number: S3F23UBSCS083 -->
+<!-- Roll Number: S3F23UBSCS079 -->
+
+<!-- Project: UCP Events - IT Society Management Platform -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UCP Events | Event Registration</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #eaf5ff;
+            color: #263c52;
+            padding: 30px 15px;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: auto;
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(30, 75, 120, 0.10);
+        }
+
+        h1 {
+            text-align: center;
+            color: #214d78;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #71869a;
+            margin-bottom: 25px;
+        }
+
+        .batch {
+            text-align: center;
+            background: #e4f1ff;
+            padding: 10px;
+            border-radius: 7px;
+            color: #214d78;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        label, .group-title {
+            display: block;
+            font-weight: 600;
+            margin: 16px 0 7px;
+            color: #214d78;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #cbddec;
+            border-radius: 7px;
+            font-size: 14px;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 90px;
+        }
+
+        .options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 8px;
+        }
+
+        .options label {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin: 0;
+            font-weight: 400;
+            color: #526b82;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        button {
+            flex: 1;
+            padding: 13px;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .submit {
+            background: #377eb8;
+            color: white;
+        }
+
+        .reset {
+            background: #e4edf5;
+            color: #214d78;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 25px;
+            color: #8294a5;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Event Registration Form</h1>
+    <p class="subtitle">Join the UCP IT Society experience!</p>
+
+    <div class="batch">
+        UNIVERSITY OF CENTRAL PUNJAB | BSCS | BATCH 2023
+    </div>
+
+    <form action="process.php" method="POST">
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="student_name"
+               placeholder="Enter your full name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email" required>
+
+        <label for="date">Preferred Event Date</label>
+        <input type="date" id="date" name="event_date" required>
+
+        <label for="event">Select an Event</label>
+        <select id="event" name="event_name" required>
+            <option value="">Choose an event</option>
+            <option value="Coding Competition">Coding Competition</option>
+            <option value="Exhibition">Exhibition</option>
+            <option value="Hackathon">Hackathon</option>
+            <option value="Seminar">Seminar</option>
+            <option value="Workshop">Workshop</option>
+        </select>
+
+        <span class="group-title">Participation Mode</span>
+        <div class="options">
+            <label>
+                <input type="radio" name="mode" value="On Campus" required>
+                On Campus
+            </label>
+
+            <label>
+                <input type="radio" name="mode" value="Online">
+                Online
+            </label>
+        </div>
+
+        <span class="group-title">Areas of Interest</span>
+        <div class="options">
+            <label>
+                <input type="checkbox" name="interests[]" value="Web Development">
+                Web Development
+            </label>
+
+            <label>
+                <input type="checkbox" name="interests[]" value="AI and Robotics">
+                AI and Robotics
+            </label>
+
+            <label>
+                <input type="checkbox" name="interests[]" value="Programming">
+                Programming
+            </label>
+
+            <label>
+                <input type="checkbox" name="interests[]" value="Cybersecurity">
+                Cybersecurity
+            </label>
+        </div>
+
+        <label for="message">Why do you want to participate?</label>
+        <textarea id="message" name="message"
+                  placeholder="Write a short message..."></textarea>
+
+        <input type="hidden" name="roll_number" value="S3F23UBSCS083">
+
+        <div class="buttons">
+            <button type="submit" class="submit">Submit Registration</button>
+            <button type="reset" class="reset">Reset Form</button>
+        </div>
+
+    </form>
+
+    <footer>
+        UCP Events | Powered by UCP IT Society
+    </footer>
+
+</div>
+
+</body>
+</html>

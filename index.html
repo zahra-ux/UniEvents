@@ -1,0 +1,1146 @@
+
+<!-- Roll Number: S3F23UBSCS083 -->
+ <!-- Roll Number: S3F23UBSCS079 -->
+<!-- Project: UCP Events - IT Society Management Platform -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UCP Events | IT Society Management Platform</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --navy: #102b50;
+            --blue: #24558a;
+            --light-blue: #eaf3fc;
+            --gold: #d9ad59;
+            --white: #ffffff;
+            --text: #253951;
+            --muted: #718096;
+            --background: #f5f8fc;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .topbar {
+            background: var(--navy);
+            color: #dce8f5;
+            padding: 9px 8%;
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        .navbar {
+            background: white;
+            padding: 17px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 3px 18px rgba(16, 43, 80, 0.08);
+        }
+
+        .logo {
+            color: var(--navy);
+            font-size: 25px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 23px;
+            list-style: none;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .nav-links a:hover {
+            color: #b18a42;
+        }
+
+        .nav-button {
+            background: var(--navy);
+            color: white !important;
+            padding: 11px 17px;
+            border-radius: 5px;
+        }
+
+        .hero {
+            min-height: 550px;
+            display: flex;
+            align-items: center;
+            padding: 80px 8%;
+            color: white;
+            background:
+                linear-gradient(100deg,
+                rgba(10, 34, 65, 0.96),
+                rgba(25, 68, 110, 0.78)),
+                url("https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1800&q=85");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-content {
+            max-width: 700px;
+        }
+
+        .eyebrow {
+            color: #e8c77e;
+            letter-spacing: 3px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 17px;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 6vw, 65px);
+            line-height: 1.12;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #e8c77e;
+        }
+
+        .hero p {
+            color: #e1eaf4;
+            font-size: 17px;
+            max-width: 590px;
+            margin-bottom: 28px;
+        }
+
+        .primary-button {
+            display: inline-block;
+            background: var(--gold);
+            color: #142d49;
+            padding: 13px 23px;
+            border-radius: 5px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .primary-button:hover {
+            background: white;
+            transform: translateY(-3px);
+        }
+
+        .outline-button {
+            display: inline-block;
+            border: 1px solid white;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 5px;
+            margin-left: 9px;
+        }
+
+        .section {
+            padding: 75px 8%;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 38px;
+        }
+
+        .section-heading small {
+            color: #a17b32;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section-heading h2 {
+            color: var(--navy);
+            font-size: 34px;
+            margin: 8px 0;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            max-width: 680px;
+            margin: auto;
+        }
+
+        .stats {
+            background: white;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            padding: 30px 8%;
+            gap: 20px;
+            box-shadow: 0 7px 25px rgba(16,43,80,0.05);
+        }
+
+        .stat {
+            text-align: center;
+            border-right: 1px solid #e4eaf1;
+        }
+
+        .stat:last-child {
+            border: none;
+        }
+
+        .stat h3 {
+            color: var(--blue);
+            font-size: 27px;
+        }
+
+        .stat p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .countdown-section {
+            background: #eaf2fa;
+            padding: 55px 8%;
+        }
+
+        .countdown-card {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+            box-shadow: 0 7px 25px rgba(16,43,80,0.06);
+        }
+
+        .countdown-info small {
+            color: #a17b32;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .countdown-info h2 {
+            color: var(--navy);
+            margin: 7px 0;
+        }
+
+        .countdown-info p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .timer {
+            display: flex;
+            gap: 10px;
+        }
+
+        .time-box {
+            background: var(--navy);
+            color: white;
+            width: 70px;
+            padding: 12px 5px;
+            border-radius: 7px;
+            text-align: center;
+        }
+
+        .time-box strong {
+            display: block;
+            font-size: 23px;
+        }
+
+        .time-box span {
+            font-size: 10px;
+            color: #d5e4f3;
+        }
+
+        .event-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 23px;
+        }
+
+        .event-card {
+            background: white;
+            border: 1px solid #e4ebf3;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .event-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 28px rgba(16,43,80,0.12);
+        }
+
+        .event-image {
+            height: 180px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .event-info {
+            padding: 20px;
+        }
+
+        .category {
+            color: #a17b32;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .event-info h3 {
+            color: var(--navy);
+            margin: 7px 0;
+        }
+
+        .event-info p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .event-bottom {
+            border-top: 1px solid #edf0f5;
+            padding-top: 13px;
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+        }
+
+        .price {
+            color: var(--blue);
+            font-weight: 800;
+        }
+
+        .details-link {
+            color: #a17b32;
+            font-weight: 700;
+        }
+
+        .platform {
+            background: #eaf2fa;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .feature {
+            background: white;
+            padding: 25px;
+            border: 1px solid #e0e9f3;
+            border-radius: 9px;
+        }
+
+        .feature-icon {
+            width: 47px;
+            height: 47px;
+            display: grid;
+            place-items: center;
+            background: #e5effa;
+            color: var(--blue);
+            border-radius: 9px;
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .feature h3 {
+            color: var(--navy);
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+
+        .feature p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .workflow {
+            background: white;
+        }
+
+        .workflow-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .workflow-card {
+            background: #f4f8fd;
+            padding: 22px 15px;
+            border-radius: 9px;
+            text-align: center;
+            border: 1px solid #e2ebf5;
+        }
+
+        .workflow-card .number {
+            color: #b18a42;
+            font-size: 25px;
+            font-weight: 800;
+        }
+
+        .workflow-card h3 {
+            color: var(--navy);
+            font-size: 15px;
+            margin: 7px 0;
+        }
+
+        .workflow-card p {
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .table-section {
+            background: #f7f9fc;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+            border: 1px solid #e1e9f2;
+            border-radius: 10px;
+            background: white;
+        }
+
+        table {
+            width: 100%;
+            min-width: 650px;
+            border-collapse: collapse;
+        }
+
+        caption {
+            background: #eaf3fc;
+            color: var(--navy);
+            font-size: 20px;
+            font-weight: 800;
+            padding: 17px;
+        }
+
+        th {
+            background: var(--navy);
+            color: white;
+            text-align: left;
+            padding: 14px;
+            font-size: 13px;
+        }
+
+        td {
+            padding: 13px 14px;
+            border-bottom: 1px solid #e9eef4;
+            font-size: 13px;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #f4f8fd;
+        }
+
+        tfoot td {
+            background: #eaf3fc;
+            color: var(--navy);
+            font-weight: 700;
+        }
+
+        .grand-total td {
+            background: #dceafa;
+            font-size: 16px;
+        }
+
+        .team {
+            background: white;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .member {
+            text-align: center;
+            background: #f7f9fc;
+            padding: 28px;
+            border-radius: 10px;
+            border: 1px solid #e2eaf3;
+        }
+
+        .member-icon {
+            width: 65px;
+            height: 65px;
+            margin: auto auto 14px;
+            display: grid;
+            place-items: center;
+            background: #e5effa;
+            color: var(--blue);
+            border-radius: 50%;
+            font-size: 22px;
+            font-weight: 800;
+        }
+
+        .member h3 {
+            color: var(--navy);
+        }
+
+        .member p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .role {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 5px 13px;
+            border-radius: 20px;
+            background: #f8f0dd;
+            color: #8a6727;
+            font-size: 11px;
+            font-weight: 800;
+        }
+
+        .contact {
+            background: var(--navy);
+            color: white;
+            text-align: center;
+            padding: 65px 8%;
+        }
+
+        .contact h2 {
+            font-size: 31px;
+            margin-bottom: 10px;
+        }
+
+        .contact p {
+            color: #d5e4f3;
+            margin-bottom: 23px;
+        }
+
+        footer {
+            background: #091d36;
+            color: #c8d5e3;
+            text-align: center;
+            padding: 23px 8%;
+            font-size: 12px;
+        }
+
+        footer strong {
+            color: white;
+        }
+
+        @media(max-width: 950px) {
+            .navbar {
+                flex-direction: column;
+                gap: 14px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .event-grid,
+            .feature-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .workflow-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 600px) {
+            .topbar {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .topbar span:last-child {
+                display: none;
+            }
+
+            .nav-links {
+                gap: 12px;
+                font-size: 11px;
+            }
+
+            .hero {
+                min-height: 470px;
+                padding: 60px 7%;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            .outline-button {
+                margin: 12px 0 0;
+            }
+
+            .section {
+                padding: 55px 6%;
+            }
+
+            .section-heading h2 {
+                font-size: 27px;
+            }
+
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .stat:nth-child(2) {
+                border: none;
+            }
+
+            .countdown-card {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 22px;
+            }
+
+            .timer {
+                width: 100%;
+                gap: 6px;
+            }
+
+            .time-box {
+                width: 25%;
+            }
+
+            .time-box strong {
+                font-size: 19px;
+            }
+
+            .event-grid,
+            .feature-grid,
+            .workflow-grid,
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="topbar">
+        <span>UNIVERSITY OF CENTRAL PUNJAB</span>
+        <span>POWERED BY UCP IT SOCIETY</span>
+    </div>
+
+    <nav class="navbar">
+        <a href="#home" class="logo">UCP <span>EVENTS.</span></a>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#events">Explore Events</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#management">Management</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact" class="nav-button">Get Started</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                UCP IT Society &mdash; Campus Technology Community
+            </div>
+
+            <h1>
+                Where Technology Meets <span>Opportunity.</span>
+            </h1>
+
+            <p>
+                Discover technology events, register for exciting
+                experiences, connect with innovators and become
+                part of the UCP IT Society community.
+            </p>
+
+            <a href="#events" class="primary-button">
+                Explore Events &rarr;
+            </a>
+
+            <a href="#features" class="outline-button">
+                Discover Platform
+            </a>
+
+        </div>
+    </header>
+
+    <section class="stats">
+        <div class="stat">
+            <h3>01</h3>
+            <p>Discover Events</p>
+        </div>
+
+        <div class="stat">
+            <h3>02</h3>
+            <p>Register Online</p>
+        </div>
+
+        <div class="stat">
+            <h3>03</h3>
+            <p>Get Digital Tickets</p>
+        </div>
+
+        <div class="stat">
+            <h3>04</h3>
+            <p>Participate &amp; Achieve</p>
+        </div>
+    </section>
+
+    <section class="countdown-section">
+
+        <div class="countdown-card">
+
+            <div class="countdown-info">
+                <small>UPCOMING EVENT SPOTLIGHT</small>
+                <h2>IT Society Hackathon</h2>
+                <p>Demo event date: 20 December 2026, 9:00 AM</p>
+                <p id="countdown-message">
+                    Time remaining until the event starts.
+                </p>
+            </div>
+
+            <div class="timer">
+                <div class="time-box">
+                    <strong id="days">00</strong>
+                    <span>Days</span>
+                </div>
+
+                <div class="time-box">
+                    <strong id="hours">00</strong>
+                    <span>Hours</span>
+                </div>
+
+                <div class="time-box">
+                    <strong id="minutes">00</strong>
+                    <span>Minutes</span>
+                </div>
+
+                <div class="time-box">
+                    <strong id="seconds">00</strong>
+                    <span>Seconds</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section" id="events">
+
+        <div class="section-heading">
+            <small>Discover Your Next Experience</small>
+            <h2>Explore IT Society Events</h2>
+            <p>
+                Participate in technology, innovation, learning
+                and creativity through events organized by
+                the UCP IT Society.
+            </p>
+        </div>
+
+        <div class="event-grid">
+
+            <div class="event-card">
+                <div class="event-image"
+                style="background-image:url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80')"></div>
+                <div class="event-info">
+                    <span class="category">Technology</span>
+                    <h3>Tech Innovation Summit</h3>
+                    <p>Discover emerging technologies and innovative ideas.</p>
+                    <div class="event-bottom">
+                        <span class="price">Rs. 500</span>
+                        <a href="#event-records" class="details-link">View Details &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-card">
+                <div class="event-image"
+                style="background-image:url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80')"></div>
+                <div class="event-info">
+                    <span class="category">Workshop</span>
+                    <h3>Web Development Workshop</h3>
+                    <p>Build practical web development skills.</p>
+                    <div class="event-bottom">
+                        <span class="price">Rs. 800</span>
+                        <a href="#event-records" class="details-link">View Details &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-card">
+                <div class="event-image"
+                style="background-image:url('https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=80')"></div>
+                <div class="event-info">
+                    <span class="category">Competition</span>
+                    <h3>Entrepreneurship Challenge</h3>
+                    <p>Present creative ideas and test your potential.</p>
+                    <div class="event-bottom">
+                        <span class="price">Rs. 600</span>
+                        <a href="#event-records" class="details-link">View Details &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section platform" id="features">
+
+        <div class="section-heading">
+            <small>One Platform, Complete Experience</small>
+            <h2>Powerful Platform Features</h2>
+            <p>
+                A centralized platform for UCP IT Society
+                events, registrations, team coordination
+                and event operations.
+            </p>
+        </div>
+
+        <div class="feature-grid">
+
+            <div class="feature">
+                <div class="feature-icon">⌕</div>
+                <h3>Smart Event Discovery</h3>
+                <p>
+                    Explore hackathons, seminars, workshops,
+                    exhibitions and coding competitions.
+                </p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">▣</div>
+                <h3>Online Registration</h3>
+                <p>
+                    Register for events and manage participation
+                    through a centralized system.
+                </p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">▦</div>
+                <h3>Digital Tickets &amp; QR Scanner</h3>
+                <p>
+                    Generate unique digital tickets and verify
+                    participant entry through QR scanning.
+                </p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">✓</div>
+                <h3>My Bookings</h3>
+                <p>
+                    Students can view their registrations,
+                    event details and ticket information.
+                </p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">▤</div>
+                <h3>Event Organizer Dashboard</h3>
+                <p>
+                    Authorized organizers can create events,
+                    manage registrations and monitor attendance.
+                </p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">⚙</div>
+                <h3>Admin &amp; Permissions</h3>
+                <p>
+                    Manage accounts, assign roles, approve events
+                    and control platform access.
+                </p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">☷</div>
+                <h3>Member Duty Dashboard</h3>
+                <p>
+                    IT Society members can view assigned duties,
+                    instructions, deadlines and task progress.
+                </p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">◷</div>
+                <h3>Event Countdown</h3>
+                <p>
+                    Display the remaining time for each
+                    upcoming event using its scheduled date.
+                </p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">▥</div>
+                <h3>Reports &amp; Certificates</h3>
+                <p>
+                    Maintain attendance records, event reports
+                    and participation certificate information.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section workflow" id="management">
+
+        <div class="section-heading">
+            <small>Organized Event Operations</small>
+            <h2>How Event Management Works</h2>
+            <p>
+                A structured process to keep IT Society
+                events organized and properly supervised.
+            </p>
+        </div>
+
+        <div class="workflow-grid">
+
+            <div class="workflow-card">
+                <div class="number">01</div>
+                <h3>Event Creation</h3>
+                <p>Organizer submits event information and schedule.</p>
+            </div>
+
+            <div class="workflow-card">
+                <div class="number">02</div>
+                <h3>Admin Approval</h3>
+                <p>Admin reviews, approves or requests changes.</p>
+            </div>
+
+            <div class="workflow-card">
+                <div class="number">03</div>
+                <h3>Student Registration</h3>
+                <p>Students register and receive their digital tickets.</p>
+            </div>
+
+            <div class="workflow-card">
+                <div class="number">04</div>
+                <h3>Event Execution</h3>
+                <p>Members perform duties and organizers verify entry.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section table-section" id="event-records">
+
+        <div class="section-heading">
+            <small>Event Registration Overview</small>
+            <h2>Featured Event Price List</h2>
+            <p>
+                Sample IT Society event records and
+                their registration prices.
+            </p>
+        </div>
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <caption>UCP IT Society &mdash; Event Registration Prices</caption>
+
+                <thead>
+                    <tr>
+                        <th>Event ID</th>
+                        <th>Event Name</th>
+                        <th>Category</th>
+                        <th>Ticket Price</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>EVT-101</td>
+                        <td>Tech Innovation Summit</td>
+                        <td rowspan="3">Tech &amp; Learning</td>
+                        <td>Rs. 500</td>
+                    </tr>
+
+                    <tr>
+                        <td>EVT-102</td>
+                        <td>Web Development Workshop</td>
+                        <td>Rs. 800</td>
+                    </tr>
+
+                    <tr>
+                        <td>EVT-103</td>
+                        <td>AI &amp; Robotics Exhibition</td>
+                        <td>Rs. 600</td>
+                    </tr>
+
+                    <tr>
+                        <td>EVT-104</td>
+                        <td>IT Society Hackathon</td>
+                        <td>Competition</td>
+                        <td>Rs. 300</td>
+                    </tr>
+
+                    <tr>
+                        <td>EVT-105</td>
+                        <td>Photography Competition</td>
+                        <td>Creativity</td>
+                        <td>Rs. 400</td>
+                    </tr>
+
+                    <tr>
+                        <td>EVT-106</td>
+                        <td>Entrepreneurship Challenge</td>
+                        <td>Innovation</td>
+                        <td>Rs. 700</td>
+                    </tr>
+
+                </tbody>
+
+                <tfoot>
+
+                    <tr>
+                        <td colspan="3">Total Ticket Value</td>
+                        <td>Rs. 3,300</td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="3">Service Charge @ 3% (Roll Number Digit)</td>
+                        <td>Rs. 99</td>
+                    </tr>
+
+                    <tr class="grand-total">
+                        <td colspan="3">Grand Total</td>
+                        <td>Rs. 3,399</td>
+                    </tr>
+
+                </tfoot>
+
+            </table>
+
+        </div>
+    </section>
+
+    <section class="section team" id="about">
+
+        <div class="section-heading">
+            <small>Project Development Team</small>
+            <h2>Meet Our Team</h2>
+            <p>
+                UCP Events is developed as a Web Programming
+                project focused on the event and operational
+                management needs of the UCP IT Society.
+            </p>
+        </div>
+
+        <div class="team-grid">
+
+            <div class="member">
+                <div class="member-icon">HZ</div>
+                <h3>Hijab Zahra</h3>
+                <p>Roll No: S3F23UBSCS083</p>
+                <span class="role">GROUP LEADER</span>
+            </div>
+
+            <div class="member">
+                <div class="member-icon">AF</div>
+                <h3>Arooj Fatima</h3>
+                <p>Roll No: S3F23UBSCS079</p>
+                <span class="role">GROUP MEMBER</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+
+        <h2>Be Part of the Next Big Event.</h2>
+
+        <p>
+            Discover technology, develop skills,
+            collaborate and achieve more with UCP IT Society.
+        </p>
+
+        <a href="#events" class="primary-button">
+            Explore Events &rarr;
+        </a>
+
+    </section>
+
+    <footer>
+        <p>
+            &copy; 2026 <strong>UCP Events</strong>.
+            Powered by UCP IT Society.
+        </p>
+
+        <p>Discover. Register. Organize. Achieve.</p>
+    </footer>
+
+    <script>
+        // Demo countdown for the sample IT Society Hackathon.
+        // Change this date when the actual event schedule is decided.
+
+        const eventDate = new Date("December 20, 2026 09:00:00").getTime();
+
+        function updateCountdown() {
+
+            const now = new Date().getTime();
+            const difference = eventDate - now;
+
+            if (difference <= 0) {
+
+                document.getElementById("days").textContent = "00";
+                document.getElementById("hours").textContent = "00";
+                document.getElementById("minutes").textContent = "00";
+                document.getElementById("seconds").textContent = "00";
+
+                document.getElementById("countdown-message").textContent =
+                    "The demo event has started or ended.";
+
+                return;
+            }
+
+            const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+            const minutes = Math.floor((difference / (1000 * 60)) % 60);
+            const seconds = Math.floor((difference / 1000) % 60);
+
+            document.getElementById("days").textContent = days;
+            document.getElementById("hours").textContent = hours;
+            document.getElementById("minutes").textContent = minutes;
+            document.getElementById("seconds").textContent = seconds;
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+    </script>
+
+</body>
+</html>

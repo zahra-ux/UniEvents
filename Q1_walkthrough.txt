@@ -1,0 +1,16 @@
+Q1 – Homepage Walkthrough
+
+The homepage of UCP Events is developed using HTML and CSS. It represents the IT Society of the University of Central Punjab and provides an overview of its event management platform. The page contains a heading, subheading, introductory paragraph and navigation menu with links to different sections.
+
+HTML entities and semantic elements are used to structure the content. The event section displays sample IT Society events, while the features section introduces services such as online registration, digital tickets, QR verification, organizer dashboards and member duty management.
+
+A table presents six sample event records with their registration fees. It includes a caption, header, body, footer, rowspan and colspan. The total event fee is Rs. 3,300. A 3% service charge of Rs. 99 is added, making the grand total Rs. 3,399.
+
+The page also includes an event countdown, project workflow, team details and footer. CSS is used for colors, layout, responsiveness and styling. JavaScript updates the sample event countdown.
+
+Reference: John Dean, Web Programming with HTML5, CSS, and JavaScript, Jones & Bartlett Learning, 2018.
+
+Relevant Chapters:
+
+- Chapter 2: Coding Standards, Block Elements, Text Elements, and Character References.
+- Chapter 5: Tables and CSS Layout.
